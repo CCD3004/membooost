@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "url": "https://raw.githubusercontent.com/CCD3004/membooost/main/MemBoost.exe",
-  "notes": "1.0.2：内置更新地址（无需 ini 也能检查更新）；手动检查会弹窗提示结果"
+  "notes": "1.0.3：更新检查自动切换国内镜像（ghfast / gh-proxy / jsDelivr），不再依赖代理"
 }
