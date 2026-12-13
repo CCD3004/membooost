@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "url": "https://raw.githubusercontent.com/CCD3004/membooost/main/MemBoost.exe",
-  "notes": "首个版本"
+  "notes": "1.0.1：窗口可自由缩放、支持最大化与 F11 全屏；界面随窗口自适应"
 }
