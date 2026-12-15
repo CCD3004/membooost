@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "url": "https://raw.githubusercontent.com/CCD3004/membooost/main/MemBoost.exe",
-  "notes": "1.0.3：更新检查自动切换国内镜像（ghfast / gh-proxy / jsDelivr），不再依赖代理"
+  "notes": "1.0.4：修复小窗口字体发糊；文字改为自适应缩字号，不再出现 345… 这类截断"
 }
