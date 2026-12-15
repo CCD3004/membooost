@@ -1,5 +1,5 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "url": "https://raw.githubusercontent.com/CCD3004/membooost/main/MemBoost.exe",
-  "notes": "1.0.4：修复小窗口字体发糊；文字改为自适应缩字号，不再出现 345… 这类截断"
+  "notes": "1.0.5：进程列表可滚动查看全部；新增「已清理」标签显示清理了哪些进程"
 }
