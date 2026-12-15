@@ -1,5 +1,5 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "url": "https://raw.githubusercontent.com/CCD3004/membooost/main/MemBoost.exe",
-  "notes": "1.0.5：进程列表可滚动查看全部；新增「已清理」标签显示清理了哪些进程"
+  "notes": "1.0.6：界面改为系统原生风格（去掉发光渐变/宣传语），跟随 Windows 浅色深色主题"
 }
