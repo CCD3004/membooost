@@ -1,5 +1,5 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "url": "https://raw.githubusercontent.com/CCD3004/membooost/main/MemBoost.exe",
-  "notes": "1.0.8：自动更新默认开启（auto=1），无需 ini 也会自动下载安装"
+  "notes": "1.0.9：自动更新前先弹窗确认，点「是」才下载；提示语更明确"
 }
